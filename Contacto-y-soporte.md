@@ -1,6 +1,6 @@
 ## 6. Contacto y Soporte
 
-### 📧 Contacto del Desarrollador
+### Contacto del Desarrollador
 
 Si tienes dudas, sugerencias o encuentras algún problema, puedes contactar:
 
@@ -11,14 +11,14 @@ Si tienes dudas, sugerencias o encuentras algún problema, puedes contactar:
 
 ---
 
-### 💡 Sugerencias y Mejoras
+### Sugerencias y Mejoras
 
 ¿Tienes ideas para mejorar Bar App?
 
 Nos encantaría escucharlas:
-- 📬 Envía un email a: tu.email@ejemplo.com
-- 💬 Crea una **Issue** en GitHub con la etiqueta `enhancement`
-- 🌟 Deja una ⭐ en el repositorio si te gusta el proyecto
+- Envía un email a: foompe@gmail.com
+- Crea una **Issue** en GitHub con la etiqueta `enhancement`
+- Deja una ⭐ en el repositorio si te gusta el proyecto
 
 ---
 
