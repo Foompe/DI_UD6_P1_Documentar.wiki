@@ -1,4 +1,4 @@
-# Manual de Usuario - Bar App
+# Manual de Usuario
 
 | Campo | Información |
 |-------|-------------|
