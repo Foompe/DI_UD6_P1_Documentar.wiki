@@ -22,7 +22,7 @@ Nos encantaría escucharlas:
 
 ---
 
-### 🕒 Horario de Soporte
+### Horario de Soporte
 
 **Soporte educativo:**
 - Lunes a Viernes: 16:00 - 22:20
