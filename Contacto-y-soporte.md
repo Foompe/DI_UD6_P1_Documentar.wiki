@@ -1,4 +1,4 @@
-## 6. Contacto y Soporte
+## Contacto y Soporte
 
 ### Contacto del Desarrollador
 
