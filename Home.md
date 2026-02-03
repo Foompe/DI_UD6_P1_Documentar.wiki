@@ -1,1 +1,11 @@
-Welcome to the DI_UD6_P1_Documentar wiki!
+# Manual de Usuario
+
+| Campo | Información |
+|-------|-------------|
+| **Versión** | 1.0.0 |
+| **Fecha** | 02 de Febrero de 2026 |
+| **Desarrollado por** | Rubén Fompedriña Añón |
+| **Contacto** | foompe@gmail.com |
+| **Asignatura** | Desarrollo de interfaces |
+| **Centro** | IES Fernando Wirtz Suarez |
+
