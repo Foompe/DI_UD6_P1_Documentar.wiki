@@ -26,8 +26,3 @@ Para eliminar un producto:
 **Sí.** Pulsa el botón **"Ver resumen"** en cualquier momento durante la creación o edición del pedido. El total se calcula automáticamente.
 
 ---
-
-### ¿Los datos se guardan automáticamente?
-**No.** Debes pulsar el botón **"Guardar"** o **"Confirmar"** para que los cambios se apliquen. Si pulsas **"Cancelar"**, todos los cambios se descartarán.
-
----
