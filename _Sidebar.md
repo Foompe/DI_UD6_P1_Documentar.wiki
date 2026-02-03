@@ -1,4 +1,9 @@
-[Índice](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/%C3%8Dndice)
-
-
-Home
+[Portada](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki)
+1. [Funcionalidad aplicación](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#funcionalidad-aplicaci%C3%B3n)
+   - 1.1. [Ver Lista de Pedidos](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#1-ver-lista-de-pedidos)
+   - 1.2. [Crear un Nuevo Pedido](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#2-crear-un-nuevo-pedido)
+   - 1.3. [Añadir Productos al Pedido](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#3-a%C3%B1adir-productos-al-pedido)
+   - 1.4. [Ver Resumen del Pedido](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#4-ver-resumen-del-pedido)
+   - 1.5. [Editar un Pedido Existente](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Explicaci%C3%B3n-aplicaci%C3%B3n#5-editar-un-pedido-existente)
+5. [Preguntas Frecuentes (FAQ)](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Preguntas-frecuentes-(FAQ)#preguntas-frecuentes-faq)
+6. [Contacto y Soporte](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Contacto-y-soporte#contacto-y-soporte)
