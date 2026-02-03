@@ -8,4 +8,4 @@
 2. [Preguntas Frecuentes (FAQ)](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Preguntas-frecuentes-(FAQ)#preguntas-frecuentes-faq)
 3. [Contacto y Soporte](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Contacto-y-soporte#contacto-y-soporte)
 4. [Guía despliegue](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Gu%C3%ADa-despliegue)
-5. [Feedback compañeros]()
+5. [Feedback compañeros](https://github.com/Foompe/DI_UD6_P1_Documentar/wiki/Feedback-compa%C3%B1eros)
