@@ -64,7 +64,7 @@ La aplicación valida en tiempo real:
 
 
 #### Paso 4: Acceder al catálogo
-1. Pulsa el botón **"Añadir productos"** (icono 🛒)
+1. Pulsa el botón **"Añadir productos"** 
 2. Se abrirá la pantalla de selección de productos
 
 **IMPORTANTE:** Debes introducir primero un nombre válido para la mesa. Si no lo haces, aparecerá un mensaje:
@@ -117,7 +117,7 @@ Para cada producto puedes:
 Antes de guardar definitivamente el pedido, puedes ver un resumen completo.
 
 #### Pasos:
-1. En la pantalla de creación, pulsa **"Ver resumen"** (icono 🧾)
+1. En la pantalla de creación, pulsa **"Ver resumen"**
 2. Se mostrará la pantalla de detalles con:
    - Nombre de la mesa (cabecera morada clara)
    - Lista completa de productos con cantidades
